@@ -3,7 +3,7 @@
 ## Contexto
 O OpenStrut V2 é um app web local (TypeScript, Bun, Vitest) que calcula lajes, vigas e pilares de concreto armado. Ele usa a NB-1/78 (norma de 1978, a do SISTRUT original) ou a NBR 6118:2023. Leia `CLAUDE.md` e `docs/SPEC.md` da raiz do projeto: são curtos e trazem as regras.
 
-A V1 é a reconstrução em QB64 do SISTRUT de 1991. O cálculo dela pela NB-1/78 está testado e é a referência. Ela fica no repositório da V1 (privado); quem tiver acesso usa:
+A V1 é a reconstrução em QB64 do SISTRUT de 1991. O cálculo dela pela NB-1/78 está testado e é a referência. Ela fica no repositório [openstrut-v1](https://github.com/gmunaro/openstrut-v1):
 - bibliotecas de cálculo: `src-reconstructed/**/*.BM`;
 - testes com valores de referência calculados à mão: `tests/T_*.BAS`;
 - formato e unidades dos dados: o documento DADOS.md da V1.
