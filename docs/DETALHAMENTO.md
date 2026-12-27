@@ -43,7 +43,7 @@ Fontes: Bastos, *Ancoragem e emenda de armaduras* (UNESP, mar/2024), chamada aqu
 
 ## Regras: NB-1/78
 
-A referência de comportamento é a V1 (repositório da V1, privado), nos arquivos `DESCALC.BM` e `T_DESCALC.BAS`. Onde a V1 reconstruída não tem a regra, vale o padrão do SISTRUT 4.0 original, no arquivo `SISTRUT.DSP` (linhas citadas abaixo).
+A referência de comportamento é a V1 (repositório [openstrut-v1](https://github.com/gmunaro/openstrut-v1)), nos arquivos `DESCALC.BM` e `T_DESCALC.BAS`. Onde a V1 reconstruída não tem a regra, vale o padrão do SISTRUT 4.0 original, no arquivo `SISTRUT.DSP` (linhas citadas abaixo).
 
 | Regra | Valor | Fonte |
 |---|---|---|

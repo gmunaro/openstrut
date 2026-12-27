@@ -1,7 +1,7 @@
 # OpenStrut V2
 
 ## Identidade
-App web local (offline, sem servidor) para calcular a estrutura de concreto armado de edifícios simples: o usuário desenha a planta de cada pavimento, e o app calcula lajes → vigas → pilares pela NBR 6118:2023 ou pela NB-1/78 e mostra a memória de cálculo. É uma reconstrução independente do SISTRUT 4.0 (1991), sem vínculo com os autores do original. A V1, reconstrução em QB64, fica num repositório separado (privado) e é a referência de comportamento para a NB-1/78; os valores dela que importam já estão nos testes e nas fixtures de `src/armazenamento/__fixtures__/v1/`. Especificação: `docs/SPEC.md`. Licença: GPL-3.0-or-later.
+App web local (offline, sem servidor) para calcular a estrutura de concreto armado de edifícios simples: o usuário desenha a planta de cada pavimento, e o app calcula lajes → vigas → pilares pela NBR 6118:2023 ou pela NB-1/78 e mostra a memória de cálculo. É uma reconstrução independente do SISTRUT 4.0 (1991), sem vínculo com os autores do original. A V1, reconstrução em QB64, fica num repositório separado, [openstrut-v1](https://github.com/gmunaro/openstrut-v1), e é a referência de comportamento para a NB-1/78; os valores dela que importam já estão nos testes e nas fixtures de `src/armazenamento/__fixtures__/v1/`. Especificação: `docs/SPEC.md`. Licença: GPL-3.0-or-later.
 
 ## Inegociáveis
 - **Resultado errado é o pior bug.** Toda fórmula leva o item da norma em comentário e na memória. Todo teste de cálculo tem valor de referência independente (exemplo publicado, conta à mão ou V1), nunca a saída da própria função.
