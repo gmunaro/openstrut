@@ -4,7 +4,7 @@ App web para calcular a estrutura de concreto armado de edifícios simples. O us
 
 > OpenStrut é uma reconstrução independente, por engenharia reversa, do SISTRUT 4.0 (1991). Sem vínculo com os autores do original.
 
-A V2 sucede o SISTRUT 4.0 (MS-DOS, 1991). A OpenStrut V1, reconstrução do original em QB64, fica num repositório separado (privado) e serve de referência para a NB-1/78. A versão desktop, que traz a V1 junto, é distribuída à parte.
+A V2 sucede o SISTRUT 4.0 (MS-DOS, 1991). A OpenStrut V1, reconstrução do original em QB64, fica num repositório separado, [openstrut-v1](https://github.com/gmunaro/openstrut-v1), e serve de referência para a NB-1/78. A versão desktop, que traz a V1 junto, é distribuída à parte.
 
 > **Os resultados exigem conferência de engenheiro responsável.** As normas ABNT são pagas e não foram lidas diretamente. Os valores da NBR 6118:2023 vêm de apostilas universitárias públicas, citadas no código e em `docs/norma/`. Os pontos sem confirmação estão marcados `[VERIFICAR]`.
 
